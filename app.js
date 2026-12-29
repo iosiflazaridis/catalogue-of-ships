@@ -2,9 +2,9 @@
    All the data is in data.js (window.COS). */
 (function () {
   'use strict';
-  // The reading on YouTube: put its video id here (the part after "watch?v=" or "youtu.be/"). The page then embeds it,
-  // and a small ▶ beside each entry, line and place plays it from there. Empty: the reading is linked to the channel.
-  var YT_ID = 'KlH91MW9KJg';
+  // The sung film on YouTube (https://youtu.be/z2K8Ow5Yjxc).
+  // The page embeds it and each ▶ beside every entry, line, and place jumps straight to that sung moment.
+  var YT_ID = 'z2K8Ow5Yjxc';
   var CHANNEL = 'https://www.youtube.com/channel/UCUFCnOKUFN1rge3LKAHL0Mw';
 
   var D = window.COS, P = D.places, ENT = D.entries, TXT = D.text;
@@ -28,7 +28,7 @@
     var f = fb.querySelector('iframe');
     var src = 'https://www.youtube-nocookie.com/embed/' + YT_ID + '?' + q;
     if (f) { f.src = src; return; }
-    fb.innerHTML = '<iframe src="' + src + '" title="The Catalogue of Ships, read in reconstructed ancient Greek" loading="lazy" ' +
+    fb.innerHTML = '<iframe src="' + src + '" title="The Catalogue of Ships, sung in reconstructed ancient Greek" loading="lazy" ' +
       'referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>';
   }
   function play(t) { embed(t || 0, true); }
@@ -36,7 +36,7 @@
     fb.classList.remove('nolink'); fb.style.cursor = 'default'; embed(0, false);
     $('#ytlink').innerHTML = '<a href="https://www.youtube.com/watch?v=' + YT_ID + '" target="_blank" rel="noopener">Watch on YouTube</a>';
   } else {
-    $('#filmsoon').innerHTML = 'The reading will be on <a href="' + CHANNEL + '">YouTube</a>.';
+    $('#filmsoon').innerHTML = 'The sung film will be on <a href="' + CHANNEL + '">YouTube</a>.';
   }
   document.addEventListener('click', function (ev) {
     var a = ev.target.closest('a.t[data-t]'); if (!a) return;
@@ -292,7 +292,7 @@
   var CHL = [[0, 'Opening'], [D.inv.t, 'The invocation of the Muses (2.484–493)'],
              [byN[1].t, 'Central Greece, from the Boeotians (2.494–558)'], [segT.ch2, 'The Peloponnese (2.559–624)'],
              [segT.ch3, 'The West (2.625–644)'], [segT.ch4, 'Crete and the Islands (2.645–680)'],
-             [segT.ch5, 'Thessaly and the North (2.681–759)'], [segT.ch6, 'The Trojans and their Allies (2.816–877)']];
+             [segT.ch5, 'Thessaly and the North (2.681–759)'], [segT.ch6, 'The Trojans and their Allies — retuning to Phrygian (2.816–877)']];
   $('#chapters').innerHTML = CHL.map(function (c) { return '<li><span class="tm">' + (YT_ID ? tlink(c[0], mmss(c[0])) : mmss(c[0])) + '</span> ' + c[1] + '</li>'; }).join('');
   var C = D.counts; $('#n-loc').textContent = C.located; $('#n-unc').textContent = C.uncertain; $('#n-unk').textContent = C.unknown;
   var pics = [];

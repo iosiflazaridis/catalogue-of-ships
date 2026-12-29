@@ -10,7 +10,7 @@ A record of Homer's Catalogue of Ships (*Iliad* 2.484–759) and of the Trojan C
 - **The contingents:** the 29 Achaean contingents and the 16 Trojan peoples, with their leaders, ships, places and lines.
 - **The ships:** the 1,186 ships of the 29 contingents.
 - **The text, entry by entry:** the Greek of Monro and Allen with A. T. Murray's English, line by line.
-- **Hear it read:** the whole Catalogue read in reconstructed ancient Greek (27 min), embedded from YouTube.
+- **Hear it sung:** the whole Catalogue sung in reconstructed ancient Greek to the seven-string gut phorminx (47 min), from *The Sung Iliad, Book 2*, embedded from YouTube.
 - **Downloads:** the places, entries and text as CSV and JSON.
 
 ## Files
@@ -25,7 +25,7 @@ A record of Homer's Catalogue of Ships (*Iliad* 2.484–759) and of the Trojan C
 The page needs no server: `index.html` also works when opened from a folder (but the YouTube player plays only
 when the page is served over http, as on GitHub Pages).
 
-The reading: put its YouTube video id in `app.js` (`var YT_ID = '...'`). The page then embeds it, and a small ▶ beside
+The sung film: embedded from YouTube (`var YT_ID = 'z2K8Ow5Yjxc'` in `app.js`, https://youtu.be/z2K8Ow5Yjxc). A small ▶ beside
 each entry, line and place plays it from there.
 
 ## Credits and licences
@@ -38,4 +38,4 @@ each entry, line and place plays it from there.
 - Earlier work: *Mapping the Catalogue of Ships* (Jenny Strauss Clay, Courtney Evans, Ben Jasnow; Scholars' Lab,
   University of Virginia), https://ships.lib.virginia.edu/.
 
-Iosif Lazaridis, 2026, made with Claude.
+Iosif Lazaridis, 2026 · Opus 5.5 (Book 2 composition & audio mastering), Gemini4Neon (gut phorminx & audit), Claude (maps, film & site).
